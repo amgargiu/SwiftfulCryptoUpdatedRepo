@@ -32,6 +32,12 @@
 		7371D9AF2F32FA6F00744F31 /* HomeStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9AE2F32FA6F00744F31 /* HomeStatsView.swift */; };
 		7371D9B32F3306B000744F31 /* MarketDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9B22F3306B000744F31 /* MarketDataModel.swift */; };
 		7371D9B52F330C5B00744F31 /* MarketDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9B42F330C5B00744F31 /* MarketDataService.swift */; };
+		7371D9F52F37BBB200744F31 /* PortfolioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9F42F37BBB200744F31 /* PortfolioView.swift */; };
+		7371D9F72F37BF9200744F31 /* XMarkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9F62F37BF9200744F31 /* XMarkButton.swift */; };
+		7371D9F92F37C91B00744F31 /* CoinLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9F82F37C91B00744F31 /* CoinLogoView.swift */; };
+		7371D9FC2F38055B00744F31 /* PortfolioContainer.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9FA2F38055B00744F31 /* PortfolioContainer.xcdatamodeld */; };
+		7371D9FE2F3806B800744F31 /* PortfolioDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9FD2F3806B800744F31 /* PortfolioDataService.swift */; };
+		7371DA002F3926F300744F31 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9FF2F3926F300744F31 /* HapticManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -61,6 +67,12 @@
 		7371D9AE2F32FA6F00744F31 /* HomeStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStatsView.swift; sourceTree = "<group>"; };
 		7371D9B22F3306B000744F31 /* MarketDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketDataModel.swift; sourceTree = "<group>"; };
 		7371D9B42F330C5B00744F31 /* MarketDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketDataService.swift; sourceTree = "<group>"; };
+		7371D9F42F37BBB200744F31 /* PortfolioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioView.swift; sourceTree = "<group>"; };
+		7371D9F62F37BF9200744F31 /* XMarkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMarkButton.swift; sourceTree = "<group>"; };
+		7371D9F82F37C91B00744F31 /* CoinLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinLogoView.swift; sourceTree = "<group>"; };
+		7371D9FB2F38055B00744F31 /* PortfolioContainer.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PortfolioContainer.xcdatamodel; sourceTree = "<group>"; };
+		7371D9FD2F3806B800744F31 /* PortfolioDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioDataService.swift; sourceTree = "<group>"; };
+		7371D9FF2F3926F300744F31 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,6 +118,7 @@
 				7371D8F12F2EDB8600744F31 /* CircleButton */,
 				7371D9A62F32C8ED00744F31 /* SearchBarView.swift */,
 				7371D9AC2F32F40D00744F31 /* StatisticView.swift */,
+				7371D9F62F37BF9200744F31 /* XMarkButton.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -124,6 +137,7 @@
 				7371D8F62F2EDB8600744F31 /* HomeView.swift */,
 				7371D9AE2F32FA6F00744F31 /* HomeStatsView.swift */,
 				7371D8F52F2EDB8600744F31 /* CoinRowView.swift */,
+				7371D9F42F37BBB200744F31 /* PortfolioView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -163,6 +177,7 @@
 				7371D8FE2F2EDB8600744F31 /* CoinModel.swift */,
 				7371D9AA2F32F28E00744F31 /* StatisticModel.swift */,
 				7371D9B22F3306B000744F31 /* MarketDataModel.swift */,
+				7371D9FA2F38055B00744F31 /* PortfolioContainer.xcdatamodeld */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -173,6 +188,7 @@
 				7371D9112F2EDC7300744F31 /* CoinDataService.swift */,
 				7371D9192F2F0CE200744F31 /* CoinImageService.swift */,
 				7371D9B42F330C5B00744F31 /* MarketDataService.swift */,
+				7371D9FD2F3806B800744F31 /* PortfolioDataService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -197,6 +213,7 @@
 			children = (
 				7371D9142F2EF62100744F31 /* NetworkingManager.swift */,
 				7371D9A42F31A91B00744F31 /* LocalFileManager.swift */,
+				7371D9FF2F3926F300744F31 /* HapticManager.swift */,
 			);
 			path = Utilities;
 			sourceTree = "<group>";
@@ -206,6 +223,7 @@
 			children = (
 				7371D9172F2F093E00744F31 /* CoinImageView.swift */,
 				7371D91B2F2F0FF800744F31 /* CoinImageViewModel.swift */,
+				7371D9F82F37C91B00744F31 /* CoinLogoView.swift */,
 			);
 			path = CoinImage;
 			sourceTree = "<group>";
@@ -282,9 +300,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7371D9FC2F38055B00744F31 /* PortfolioContainer.xcdatamodeld in Sources */,
 				7371D9AB2F32F28E00744F31 /* StatisticModel.swift in Sources */,
 				7371D9122F2EDC7300744F31 /* CoinDataService.swift in Sources */,
 				7371D9052F2EDB8600744F31 /* CircleButtonAnimationView.swift in Sources */,
+				7371D9F72F37BF9200744F31 /* XMarkButton.swift in Sources */,
 				7371D9062F2EDB8600744F31 /* CircleButtonView.swift in Sources */,
 				7371D9072F2EDB8600744F31 /* HomeViewModel.swift in Sources */,
 				7371D9A52F31A91B00744F31 /* LocalFileManager.swift in Sources */,
@@ -296,16 +316,20 @@
 				7371D9A92F32CFBE00744F31 /* UIApplication.swift in Sources */,
 				7371D90A2F2EDB8600744F31 /* Color.swift in Sources */,
 				7371D90B2F2EDB8600744F31 /* Double.swift in Sources */,
+				7371DA002F3926F300744F31 /* HapticManager.swift in Sources */,
 				7371D9A72F32C8ED00744F31 /* SearchBarView.swift in Sources */,
 				7371D9152F2EF62100744F31 /* NetworkingManager.swift in Sources */,
+				7371D9F92F37C91B00744F31 /* CoinLogoView.swift in Sources */,
 				7371D9AF2F32FA6F00744F31 /* HomeStatsView.swift in Sources */,
 				7371D9B52F330C5B00744F31 /* MarketDataService.swift in Sources */,
 				7371D90C2F2EDB8600744F31 /* PreviewProvider.swift in Sources */,
 				7371D91C2F2F0FF800744F31 /* CoinImageViewModel.swift in Sources */,
 				7371D90D2F2EDB8600744F31 /* CoinModel.swift in Sources */,
+				7371D9F52F37BBB200744F31 /* PortfolioView.swift in Sources */,
 				7371D90E2F2EDB8600744F31 /* ContentView.swift in Sources */,
 				7371D91A2F2F0CE200744F31 /* CoinImageService.swift in Sources */,
 				7371D90F2F2EDB8600744F31 /* SwiftfulCryptoApp.swift in Sources */,
+				7371D9FE2F3806B800744F31 /* PortfolioDataService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -521,6 +545,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		7371D9FA2F38055B00744F31 /* PortfolioContainer.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				7371D9FB2F38055B00744F31 /* PortfolioContainer.xcdatamodel */,
+			);
+			currentVersion = 7371D9FB2F38055B00744F31 /* PortfolioContainer.xcdatamodel */;
+			path = PortfolioContainer.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 7371D8AC2F2D910500744F31 /* Project object */;
 }

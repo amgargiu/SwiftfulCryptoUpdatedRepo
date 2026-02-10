@@ -27,7 +27,7 @@ class MarketDataService {
         
     }
     
-    private func getData() {
+    func getData() {
         
         
         guard let url = URL(string: "https://api.coingecko.com/api/v3/global") else { return }

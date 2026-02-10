@@ -201,16 +201,19 @@ struct MarketDataModel: Codable {
     
     var marketCap: String {
         
-//        if let item = totalMarketCap.first(where: { (key, value) -> Bool in
-//            return key == "usd" // if this is true in that we can get this item in the Dict - enter following closure
-//        }) {
-//            return "\(item.value)"
-//        }
-//        return "N/A"
-        
-        
-        if let item = totalMarketCap.first(where: { $0.key == "usd"}) {
+        //Long version
+        /*
+        if let item = totalMarketCap.first(where: { (key, value) -> Bool in
+            return key == "usd" // if this is true in that we can get this item in the Dict - enter following closure
+        }) {
             return "\(item.value)"
+        }
+        return "N/A"
+         */
+        
+        //Shorter version
+        if let item = totalMarketCap.first(where: { $0.key == "usd"}) {
+            return "$" + item.value.formattedWithAbbreviations()
         }
         return ""
     }
@@ -218,7 +221,7 @@ struct MarketDataModel: Codable {
     
     var volume : String {
         if let item = totalVolume.first(where: { $0.key == "usd"}) { // if let unwrap because .first where is optional if does not find value
-            return "\(item.value)"
+            return "$" + item.value.formattedWithAbbreviations()
         }
         return ""
 
