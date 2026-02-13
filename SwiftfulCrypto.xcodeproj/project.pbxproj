@@ -38,6 +38,10 @@
 		7371D9FC2F38055B00744F31 /* PortfolioContainer.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9FA2F38055B00744F31 /* PortfolioContainer.xcdatamodeld */; };
 		7371D9FE2F3806B800744F31 /* PortfolioDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9FD2F3806B800744F31 /* PortfolioDataService.swift */; };
 		7371DA002F3926F300744F31 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371D9FF2F3926F300744F31 /* HapticManager.swift */; };
+		7371DA052F3D886A00744F31 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA042F3D886A00744F31 /* DetailView.swift */; };
+		7371DA072F3EEE0800744F31 /* CoinDetailModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA062F3EEE0800744F31 /* CoinDetailModel.swift */; };
+		7371DA092F3EF5C400744F31 /* DetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA082F3EF5C400744F31 /* DetailViewModel.swift */; };
+		7371DA0B2F3EF60700744F31 /* CoinDetailDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA0A2F3EF60700744F31 /* CoinDetailDataService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -73,6 +77,10 @@
 		7371D9FB2F38055B00744F31 /* PortfolioContainer.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PortfolioContainer.xcdatamodel; sourceTree = "<group>"; };
 		7371D9FD2F3806B800744F31 /* PortfolioDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioDataService.swift; sourceTree = "<group>"; };
 		7371D9FF2F3926F300744F31 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		7371DA042F3D886A00744F31 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		7371DA062F3EEE0800744F31 /* CoinDetailModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailModel.swift; sourceTree = "<group>"; };
+		7371DA082F3EF5C400744F31 /* DetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewModel.swift; sourceTree = "<group>"; };
+		7371DA0A2F3EF60700744F31 /* CoinDetailDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailDataService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -156,6 +164,7 @@
 			children = (
 				7371D8F22F2EDB8600744F31 /* Components */,
 				7371D8F82F2EDB8600744F31 /* Home */,
+				7371DA012F3D87F100744F31 /* Detail */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -175,6 +184,7 @@
 			isa = PBXGroup;
 			children = (
 				7371D8FE2F2EDB8600744F31 /* CoinModel.swift */,
+				7371DA062F3EEE0800744F31 /* CoinDetailModel.swift */,
 				7371D9AA2F32F28E00744F31 /* StatisticModel.swift */,
 				7371D9B22F3306B000744F31 /* MarketDataModel.swift */,
 				7371D9FA2F38055B00744F31 /* PortfolioContainer.xcdatamodeld */,
@@ -186,6 +196,7 @@
 			isa = PBXGroup;
 			children = (
 				7371D9112F2EDC7300744F31 /* CoinDataService.swift */,
+				7371DA0A2F3EF60700744F31 /* CoinDetailDataService.swift */,
 				7371D9192F2F0CE200744F31 /* CoinImageService.swift */,
 				7371D9B42F330C5B00744F31 /* MarketDataService.swift */,
 				7371D9FD2F3806B800744F31 /* PortfolioDataService.swift */,
@@ -226,6 +237,31 @@
 				7371D9F82F37C91B00744F31 /* CoinLogoView.swift */,
 			);
 			path = CoinImage;
+			sourceTree = "<group>";
+		};
+		7371DA012F3D87F100744F31 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				7371DA022F3D883400744F31 /* ViewModels */,
+				7371DA032F3D884100744F31 /* Views */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		7371DA022F3D883400744F31 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7371DA082F3EF5C400744F31 /* DetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7371DA032F3D884100744F31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7371DA042F3D886A00744F31 /* DetailView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -316,6 +352,7 @@
 				7371D9A92F32CFBE00744F31 /* UIApplication.swift in Sources */,
 				7371D90A2F2EDB8600744F31 /* Color.swift in Sources */,
 				7371D90B2F2EDB8600744F31 /* Double.swift in Sources */,
+				7371DA052F3D886A00744F31 /* DetailView.swift in Sources */,
 				7371DA002F3926F300744F31 /* HapticManager.swift in Sources */,
 				7371D9A72F32C8ED00744F31 /* SearchBarView.swift in Sources */,
 				7371D9152F2EF62100744F31 /* NetworkingManager.swift in Sources */,
@@ -328,7 +365,10 @@
 				7371D9F52F37BBB200744F31 /* PortfolioView.swift in Sources */,
 				7371D90E2F2EDB8600744F31 /* ContentView.swift in Sources */,
 				7371D91A2F2F0CE200744F31 /* CoinImageService.swift in Sources */,
+				7371DA072F3EEE0800744F31 /* CoinDetailModel.swift in Sources */,
 				7371D90F2F2EDB8600744F31 /* SwiftfulCryptoApp.swift in Sources */,
+				7371DA0B2F3EF60700744F31 /* CoinDetailDataService.swift in Sources */,
+				7371DA092F3EF5C400744F31 /* DetailViewModel.swift in Sources */,
 				7371D9FE2F3806B800744F31 /* PortfolioDataService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

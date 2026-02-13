@@ -51,6 +51,9 @@ struct HomeView: View {
             }
             
         }
+        .navigationDestination(for: CoinModel.self) { coin in
+            DetailView(coin: coin)
+        }
         .sheet(isPresented: $showAddPortfolioView) {
             PortfolioView()
                 .environmentObject(vm)
@@ -66,7 +69,7 @@ struct HomeView: View {
 
 
 #Preview {
-    NavigationView{
+    NavigationStack{
         HomeView()
             .navigationBarHidden(true)
     }
@@ -124,8 +127,12 @@ extension HomeView {
     private var allCoinsList : some View {
         List {
             ForEach(vm.allCoins) { coin in
-                CoinRowView(coin: coin, showHoldingsColumn: false)
-                    .listRowInsets(.init(top: 10, leading: 0, bottom: 5, trailing: 10))
+                NavigationLink(value: coin) {
+                    CoinRowView(coin: coin, showHoldingsColumn: false)
+                        .listRowInsets(.init(top: 10, leading: 0, bottom: 5, trailing: 10))
+                }
+                .listRowInsets(.init(top: 0, leading: 0, bottom: 0, trailing: 10))
+                .navigationLinkIndicatorVisibility(.hidden)
             }
         }
         .listStyle(PlainListStyle())
@@ -143,6 +150,9 @@ extension HomeView {
             }
         }
         .listStyle(PlainListStyle())
+        .refreshable {
+            vm.reloadData()
+        }
     }
     
     

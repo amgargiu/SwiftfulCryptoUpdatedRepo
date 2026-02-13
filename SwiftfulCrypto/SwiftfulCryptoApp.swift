@@ -21,7 +21,7 @@ struct SwiftfulCryptoApp: App {
         
         
         WindowGroup {
-            NavigationView{
+            NavigationStack{
                 HomeView()
                     .navigationBarHidden(true)
             }

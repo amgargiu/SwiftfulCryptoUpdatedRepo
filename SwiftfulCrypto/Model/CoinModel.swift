@@ -61,7 +61,7 @@ import Foundation
 
 
 
-struct CoinModel: Identifiable, Codable {
+struct CoinModel: Identifiable, Codable, Hashable {
     
     let id, symbol, name: String
     let image: String
@@ -122,6 +122,15 @@ struct CoinModel: Identifiable, Codable {
     
     var rank : Int {
         return Int(marketCapRank ?? 0)
+    }
+    
+    func hash(into hasher: inout Hasher) {
+        // We only need to hash the id because it's guaranteed to be unique
+        hasher.combine(id)
+    }
+
+    static func == (lhs: CoinModel, rhs: CoinModel) -> Bool {
+        return lhs.id == rhs.id
     }
     
     

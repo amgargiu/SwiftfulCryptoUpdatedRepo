@@ -48,6 +48,7 @@ class HomeViewModel: ObservableObject {
              .store(in: &cancellables)
          */
   
+        
         // updates all coins list
         
         $searchText // subscrve to search text - combine w/ subbing to allcoins - need for editing filter
@@ -63,7 +64,7 @@ class HomeViewModel: ObservableObject {
         // updates the portfolioCoins
         $allCoins // [CoinModel]
             .combineLatest(portfolioDataService.$savedEntities) // [Portfolio Entity]
-            .map(mapAllCoindToPortfolioCoins) // return is CoinModel filtered [CoinModel] for portfolioCoins to use
+            .map(mapAllCoinsToPortfolioCoins) // return is CoinModel filtered [CoinModel] for portfolioCoins to use
             .sink(receiveValue: { [weak self] returnedCoins in
                 guard let self = self else { return }
                 self.portfolioCoins = sortPortfolioCoinsIfNeeded(coins: returnedCoins)
@@ -73,7 +74,7 @@ class HomeViewModel: ObservableObject {
         
         // Updates market data
         marketDataService.$marketData //here  get  output of MarketDataModel - we want Statistics Array [StatisticModel]
-            .combineLatest($portfolioCoins)
+            .combineLatest($portfolioCoins) // for 4th stat in header (portfolio value)
             .map(mapGlobalMarketData)
             .sink(receiveValue: { [weak self] stats in
                 self?.statistics = stats
@@ -97,7 +98,7 @@ class HomeViewModel: ObservableObject {
         
     }
     
-    
+    // .map for first sub
     private func filterAndSortCoins(searchText: String, allCoinsArray: [CoinModel], sort: SortOption) -> [CoinModel] {
         var updatedCoins = filterCoins(searchText: searchText, allCoinsArray: allCoinsArray)
         // Sort
@@ -145,8 +146,8 @@ class HomeViewModel: ObservableObject {
         return queryArray
     }
     
-    
-    private func mapAllCoindToPortfolioCoins(allCoins: [CoinModel], portfolioEntities: [PortfolioEntity]) -> [CoinModel] {
+    // map for 2nd sub for portfolio coins
+    private func mapAllCoinsToPortfolioCoins(allCoins: [CoinModel], portfolioEntities: [PortfolioEntity]) -> [CoinModel] {
         allCoins.compactMap { coin -> CoinModel? in
                 
                 guard let entity = portfolioEntities.first(where: { $0.coinID == coin.id }) else { return nil }
@@ -161,7 +162,7 @@ class HomeViewModel: ObservableObject {
         var stats : [StatisticModel] = []
         guard let data = marketData else { return stats} // unwrap optional return from data service
         
-        // Make the 4 Stats
+        // Make the 4 Stats - first 3 general market - last one portfolio specifc
         let marketCap = StatisticModel(title: "Market Cap", value: data.marketCap, percentageChange: data.marketCapChangePercentage24HUsd)
         let volume = StatisticModel(title: "24h Volume", value: data.volume)
         let btcDominance = StatisticModel(title: "BTC Dominance", value: data.btcDominance)
@@ -169,7 +170,7 @@ class HomeViewModel: ObservableObject {
         
         
         
-        // get value of portflio - access portfolio coins
+        // get current value of portflio - access portfolio coins
         let portfolioValue = portfolioCoins.map { coin -> Double in // will give us an array [Double] mapped from [CoinModle]
             return coin.currentHoldingsValue
         }

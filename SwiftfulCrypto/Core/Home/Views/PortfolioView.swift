@@ -19,7 +19,7 @@ struct PortfolioView: View {
     
     var body: some View {
         
-        NavigationView {
+        NavigationStack {
             ScrollView {
                 VStack (alignment: .leading, spacing: 0) {
                     SearchBarView(searchText: $vm.searchText)
@@ -172,7 +172,7 @@ extension PortfolioView {
         // show checkmark
         withAnimation(.easeIn) {
             showSaveCheckmark = true
-            removeSelectedCoin() // makes quanity text 0
+            removeSelectedCoin() // reset search text
         }
         // hide keyboard
         UIApplication.shared.endEditing()
