@@ -10,7 +10,6 @@ import SwiftUI
 // Sheet that pops up
 struct PortfolioView: View {
         
-    @Environment(\.dismiss) var dismiss
     @EnvironmentObject private var vm : HomeViewModel
     
     @State private var selectedCoin: CoinModel? = nil
@@ -34,7 +33,7 @@ struct PortfolioView: View {
             .navigationTitle("Edit portfolio")
             .toolbar(content: {
                 ToolbarItem(placement: .topBarLeading) {
-                    XMarkButton(dismiss: _dismiss)
+                    XMarkButton()
                 }
                 
                 ToolbarItem(placement: .topBarTrailing) {

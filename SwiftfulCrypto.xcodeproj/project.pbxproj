@@ -42,6 +42,10 @@
 		7371DA072F3EEE0800744F31 /* CoinDetailModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA062F3EEE0800744F31 /* CoinDetailModel.swift */; };
 		7371DA092F3EF5C400744F31 /* DetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA082F3EF5C400744F31 /* DetailViewModel.swift */; };
 		7371DA0B2F3EF60700744F31 /* CoinDetailDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA0A2F3EF60700744F31 /* CoinDetailDataService.swift */; };
+		7371DA0D2F4108F600744F31 /* ChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA0C2F4108F600744F31 /* ChartView.swift */; };
+		7371DA0F2F42643800744F31 /* Date.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA0E2F42643800744F31 /* Date.swift */; };
+		7371DA112F42CF5400744F31 /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA102F42CF5300744F31 /* String.swift */; };
+		7371DA172F42D7BC00744F31 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7371DA162F42D7BC00744F31 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -81,6 +85,10 @@
 		7371DA062F3EEE0800744F31 /* CoinDetailModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailModel.swift; sourceTree = "<group>"; };
 		7371DA082F3EF5C400744F31 /* DetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewModel.swift; sourceTree = "<group>"; };
 		7371DA0A2F3EF60700744F31 /* CoinDetailDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailDataService.swift; sourceTree = "<group>"; };
+		7371DA0C2F4108F600744F31 /* ChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartView.swift; sourceTree = "<group>"; };
+		7371DA0E2F42643800744F31 /* Date.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Date.swift; sourceTree = "<group>"; };
+		7371DA102F42CF5300744F31 /* String.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String.swift; sourceTree = "<group>"; };
+		7371DA162F42D7BC00744F31 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -162,6 +170,7 @@
 		7371D8F92F2EDB8600744F31 /* Core */ = {
 			isa = PBXGroup;
 			children = (
+				7371DA122F42D6D600744F31 /* Settings */,
 				7371D8F22F2EDB8600744F31 /* Components */,
 				7371D8F82F2EDB8600744F31 /* Home */,
 				7371DA012F3D87F100744F31 /* Detail */,
@@ -176,6 +185,8 @@
 				7371D8FB2F2EDB8600744F31 /* Double.swift */,
 				7371D8FC2F2EDB8600744F31 /* PreviewProvider.swift */,
 				7371D9A82F32CFBE00744F31 /* UIApplication.swift */,
+				7371DA0E2F42643800744F31 /* Date.swift */,
+				7371DA102F42CF5300744F31 /* String.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -260,6 +271,23 @@
 			isa = PBXGroup;
 			children = (
 				7371DA042F3D886A00744F31 /* DetailView.swift */,
+				7371DA0C2F4108F600744F31 /* ChartView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7371DA122F42D6D600744F31 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7371DA132F42D6E500744F31 /* Views */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7371DA132F42D6E500744F31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7371DA162F42D7BC00744F31 /* SettingsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -339,9 +367,11 @@
 				7371D9FC2F38055B00744F31 /* PortfolioContainer.xcdatamodeld in Sources */,
 				7371D9AB2F32F28E00744F31 /* StatisticModel.swift in Sources */,
 				7371D9122F2EDC7300744F31 /* CoinDataService.swift in Sources */,
+				7371DA0D2F4108F600744F31 /* ChartView.swift in Sources */,
 				7371D9052F2EDB8600744F31 /* CircleButtonAnimationView.swift in Sources */,
 				7371D9F72F37BF9200744F31 /* XMarkButton.swift in Sources */,
 				7371D9062F2EDB8600744F31 /* CircleButtonView.swift in Sources */,
+				7371DA0F2F42643800744F31 /* Date.swift in Sources */,
 				7371D9072F2EDB8600744F31 /* HomeViewModel.swift in Sources */,
 				7371D9A52F31A91B00744F31 /* LocalFileManager.swift in Sources */,
 				7371D9B32F3306B000744F31 /* MarketDataModel.swift in Sources */,
@@ -361,6 +391,7 @@
 				7371D9B52F330C5B00744F31 /* MarketDataService.swift in Sources */,
 				7371D90C2F2EDB8600744F31 /* PreviewProvider.swift in Sources */,
 				7371D91C2F2F0FF800744F31 /* CoinImageViewModel.swift in Sources */,
+				7371DA112F42CF5400744F31 /* String.swift in Sources */,
 				7371D90D2F2EDB8600744F31 /* CoinModel.swift in Sources */,
 				7371D9F52F37BBB200744F31 /* PortfolioView.swift in Sources */,
 				7371D90E2F2EDB8600744F31 /* ContentView.swift in Sources */,
@@ -370,6 +401,7 @@
 				7371DA0B2F3EF60700744F31 /* CoinDetailDataService.swift in Sources */,
 				7371DA092F3EF5C400744F31 /* DetailViewModel.swift in Sources */,
 				7371D9FE2F3806B800744F31 /* PortfolioDataService.swift in Sources */,
+				7371DA172F42D7BC00744F31 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

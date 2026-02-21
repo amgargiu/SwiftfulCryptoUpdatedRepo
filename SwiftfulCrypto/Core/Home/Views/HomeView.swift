@@ -11,8 +11,9 @@ struct HomeView: View {
     
     @EnvironmentObject private var vm : HomeViewModel
     
-    @State private var showPortfolio: Bool = false // animate right
-    @State private var showAddPortfolioView: Bool = false //
+    @State private var showPortfolio: Bool = false // animate right to show potfolio List
+    @State private var showAddPortfolioView: Bool = false // pop-up the add to portfolio view
+    @State private var showSettingsView: Bool = false // settings sheet
     @State var scale: CGFloat = 1
     
     var body: some View {
@@ -58,6 +59,9 @@ struct HomeView: View {
             PortfolioView()
                 .environmentObject(vm)
         }
+        .sheet(isPresented: $showSettingsView) {
+            SettingsView()
+        }
         
         
         
@@ -89,6 +93,8 @@ extension HomeView {
                 .onTapGesture {
                     if showPortfolio {
                         showAddPortfolioView.toggle()
+                    } else {
+                        showSettingsView.toggle()
                     }
                 }
                 .scaleEffect(scale)
